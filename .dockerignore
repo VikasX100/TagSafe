@@ -1,0 +1,10 @@
+.git
+.gitignore
+
+# Build/runtime artifacts not required in container image
+qrcodes/*.png
+storage/rate_limits/*.json
+
+# Large local media files not used by the running app
+*.mp4
+WhatsApp Image 2026-03-05 at 11.40.11 PM.jpeg
